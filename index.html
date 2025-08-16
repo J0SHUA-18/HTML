@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JOSHUA DE GUZMAN WEBSITE PORTFOLIO</title>
+    <style>
+        body {
+            background: linear-gradient(#2F5061, #121212);
+            margin: 0;
+            height: 100vh;
+            width: 100%;
+            color: white;
+            font-family: 'Times New Roman', sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            width: 100%;
+            background: transparent;
+            position: fixed;
+            z-index: 1000;
+        }
+
+        .navparag {
+            font-size: 30px;
+            margin-right: auto;
+        }
+
+        .navbar a {
+            font-size: 28px;
+            color: white;
+            text-decoration: none;
+            margin-left: 10px;
+            margin-right: 40px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: darkcyan;
+            transform: scale(1.2);
+            text-decoration: underline 4px;
+        }
+
+        .home-button {
+            text-decoration: underline;
+        }
+
+        .main-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100vh;
+            padding: 0 100px;
+        }
+
+        .name-box {
+            max-width: 50%;
+            background: rgba(0, 0, 0, 0.1);
+            border: 3px solid darkslategray;
+            border-radius: 20px;
+            padding: 16px 60px;
+            text-align: left;
+            padding-left: 20px;
+            line-height: 80px;
+        }
+
+        .parag1 {
+            font-size: 31px;
+            text-shadow: -6px 6px 4px black;
+            text-align: left;
+        }
+
+        .joshua {
+            font-size: 95px;
+            text-shadow: -9px 9px 4px black;
+            text-indent: 35px;
+            line-height: 110px;
+        }
+
+        .deguzman {	
+            font-size: 95px;
+            text-shadow: -9px 9px 4px black;
+            text-indent: 98px;
+            line-height: 110px;
+        }
+
+        .parag2 {
+            font-size: 31px;
+            text-shadow: -6px 6px 4px black;
+        }
+
+        .profile-pic {
+            width: 450px;
+            height: 450px;
+            border-radius: 50%;
+            border: 6px solid black;
+            object-fit: cover;
+            object-position: top;
+        }
+
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="navparag">PORTFOLIO</div>
+    <a href="#home" class="home-button">HOME</a>
+    <a href="nodes/aboutme.html">ABOUT ME</a>
+    <a href="nodes/education.html">EDUCATION</a>
+    <a href="nodes/projects.html">PROJECTS</a>
+    <a href="nodes/contact.html">CONTACTS</a>
+</nav>
+
+<div class="main-container">
+    <div class="name-box">
+        <div class="parag1">HELLO I`M</div>
+        <div class="joshua">JOSHUA</div>
+        <div class="deguzman">DE GUZMAN</div>
+        <div class="parag2">AN ASPIRING TECH SUPPORT / PROGRAMMER</div>
+	</div>
+    <img src="image/image1.jpg" class="profile-pic">
+</div>
+
+</body>
+</html>
